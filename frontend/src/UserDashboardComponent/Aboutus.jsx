@@ -1,6 +1,6 @@
 import React from "react";
 import "bootstrap/dist/css/bootstrap.min.css";
-import "../Styles/AboutUs.css";
+import "../Styles/Aboutus.css";
 import { useNavigate } from "react-router-dom";
 import Founder from "../Components/Founder";
 import ourjourney from "../assets/images/ourjourney.png";

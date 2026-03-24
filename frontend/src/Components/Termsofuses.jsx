@@ -1,5 +1,5 @@
 import React from "react";
-import "../Styles/TermsOfUses.css";
+import "../Styles/TermsofUses.css";
 import { useNavigate } from "react-router-dom";
 
 const TermsOfUses = () => {
